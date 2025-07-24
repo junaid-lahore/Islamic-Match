@@ -1,0 +1,91 @@
+import { User } from '../types';
+
+export const mockUsers: User[] = [
+  {
+    id: '1',
+    name: 'Aisha Rahman',
+    age: 26,
+    location: 'London, UK',
+    education: 'Masters in Computer Science',
+    profession: 'Software Engineer',
+    religiosity: 'Practicing',
+    hijab: true,
+    prayer: 'Regular',
+    image: 'https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=400',
+    bio: 'Looking for a practicing Muslim who values family and faith.',
+    verified: true,
+    lastActive: '2 hours ago'
+  },
+  {
+    id: '2',
+    name: 'Omar Hassan',
+    age: 29,
+    location: 'Toronto, Canada',
+    education: 'PhD in Engineering',
+    profession: 'Research Engineer',
+    religiosity: 'Very Religious',
+    prayer: 'Regular',
+    image: 'https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=400',
+    bio: 'Seeking a righteous wife to build a family based on Islamic values.',
+    verified: true,
+    lastActive: '1 hour ago'
+  },
+  {
+    id: '3',
+    name: 'Fatima Al-Zahra',
+    age: 24,
+    location: 'Dubai, UAE',
+    education: 'Bachelor in Medicine',
+    profession: 'Doctor',
+    religiosity: 'Practicing',
+    hijab: true,
+    prayer: 'Regular',
+    image: 'https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=400',
+    bio: 'Medical professional looking for a compatible life partner.',
+    verified: true,
+    lastActive: '30 minutes ago'
+  },
+  {
+    id: '4',
+    name: 'Ahmed Ibrahim',
+    age: 31,
+    location: 'New York, USA',
+    education: 'MBA',
+    profession: 'Business Consultant',
+    religiosity: 'Practicing',
+    prayer: 'Regular',
+    image: 'https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=400',
+    bio: 'Entrepreneur seeking a partner who shares Islamic values and ambitions.',
+    verified: true,
+    lastActive: '4 hours ago'
+  },
+  {
+    id: '5',
+    name: 'Zainab Malik',
+    age: 27,
+    location: 'Karachi, Pakistan',
+    education: 'Masters in Education',
+    profession: 'Teacher',
+    religiosity: 'Very Religious',
+    hijab: true,
+    prayer: 'Regular',
+    image: 'https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=400',
+    bio: 'Educator passionate about Islamic teachings and family values.',
+    verified: true,
+    lastActive: '1 day ago'
+  },
+  {
+    id: '6',
+    name: 'Yusuf Ali',
+    age: 28,
+    location: 'Manchester, UK',
+    education: 'Bachelor in Finance',
+    profession: 'Financial Analyst',
+    religiosity: 'Practicing',
+    prayer: 'Regular',
+    image: 'https://images.pexels.com/photos/1040880/pexels-photo-1040880.jpeg?auto=compress&cs=tinysrgb&w=400',
+    bio: 'Finance professional looking for a practicing Muslim wife.',
+    verified: false,
+    lastActive: '6 hours ago'
+  }
+];
